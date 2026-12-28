@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♻ Smart Waste Management</h1>
+    <p>Welcome Back!</p>
+</header>
+
+<main>
+    <form action="login.php" method="POST">
+        <h2>🔐 User Login</h2>
+
+        <input type="text"
+               name="username"
+               placeholder="Enter Username"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Enter Password"
+               required>
+
+        <button type="submit">Login</button>
+
+        <p style="text-align:center; margin-top:20px;">
+            Don't have an account?
+            <a href="register.html">Register Here</a>
+        </p>
+
+        <p style="text-align:center; margin-top:15px;">
+            <a href="index.php">← Back to Home</a>
+        </p>
+    </form>
+</main>
+
+</body>
+</html>

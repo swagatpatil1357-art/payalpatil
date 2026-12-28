@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Waste Request Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♻ Smart Waste Management</h1>
+    <p>Submit Your Waste Request</p>
+</header>
+
+<main>
+    <form action="waste_request.php" method="POST">
+
+        <h2>Waste Collection Request</h2>
+
+        
+
+        <label>Waste Category</label>
+        <select name="category_id" required>
+            <option value="">Select Waste Type</option>
+            <option value="1">Dry Waste</option>
+            <option value="2">Wet Waste</option>
+            <option value="3">Plastic Waste</option>
+            <option value="4">Electronic Waste</option>
+            <option value="5">Paper Waste</option>
+        </select>
+
+        <label>Quantity (Kg)</label>
+        <input type="number" name="quantity"
+               min="1" step="0.1"
+               placeholder="Enter Quantity" required>
+
+        <label>Pickup Address</label>
+        <textarea name="pickup_address"
+                  placeholder="Enter Pickup Address"
+                  required></textarea>
+
+        <label>Request Date</label>
+        <input type="date" name="request_date" required>
+
+        <button type="submit">Submit Request</button>
+
+        <p>
+            <a href="user_dashboard.php">Back to Dashboard</a>
+        </p>
+
+    </form>
+</main>
+
+</body>
+</html>

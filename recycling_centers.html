@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Recycling Centers</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef8f0;
+}
+
+header {
+    background: linear-gradient(135deg, #087f5b, #38b66b);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+main {
+    padding: 30px 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #087f5b;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    color: #087f5b;
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+.card p {
+    color: #444;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.back {
+    text-align: center;
+    margin: 35px 0 15px;
+}
+
+.back a {
+    background: #087f5b;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+.back a:hover {
+    background: #055c42;
+}
+
+footer {
+    background: #087f5b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>♻ Smart Waste Management</h1>
+    <p>Find Recycling Centers</p>
+</header>
+
+<main>
+
+<h2>♻ Recycling Centers</h2>
+
+<div class="cards">
+
+    <!-- Plastic Center -->
+    <div class="card">
+        <img src="images/plastic_waste.jpeg" alt="Plastic Recycling Center">
+
+        <div class="card-content">
+            <h3>♻ Plastic Recycling Center</h3>
+            <p><b>Waste Type:</b> Plastic Waste</p>
+            <p><b>Service:</b> Plastic collection and recycling.</p>
+        </div>
+    </div>
+
+    <!-- Paper Center -->
+    <div class="card">
+        <img src="images/paper_waste.jpeg " alt="Paper Recycling Center">
+
+        <div class="card-content">
+            <h3>📄 Paper Recycling Center</h3>
+            <p><b>Waste Type:</b> Paper Waste</p>
+            <p><b>Service:</b> Paper and cardboard recycling.</p>
+        </div>
+    </div>
+
+    <!-- E-Waste Center -->
+    <div class="card">
+        <img src="images/E_waste.jpeg" alt="E-Waste Recycling Center">
+
+        <div class="card-content">
+            <h3>🔋 E-Waste Recycling Center</h3>
+            <p><b>Waste Type:</b> Electronic Waste</p>
+            <p><b>Service:</b> Electronic waste collection.</p>
+        </div>
+    </div>
+
+    <!-- Organic Center -->
+    <div class="card">
+        <img src="images/wet_waste.jpeg" alt="Organic Waste Center">
+
+        <div class="card-content">
+            <h3>🌱 Organic Waste Center</h3>
+            <p><b>Waste Type:</b> Wet Waste</p>
+            <p><b>Service:</b> Composting and organic recycling.</p>
+        </div>
+    </div>
+
+</div>
+
+<div class="back">
+    <a href="user_dashboard.php">← Back to Dashboard</a>
+</div>
+
+</main>
+
+<footer>
+    <p>© 2026 Smart Waste Management & Recycling Portal</p>
+    <p>Keep Your City Clean and Green 🌍</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♻ Smart Waste Management</h1>
+    <p>Share Your Feedback</p>
+</header>
+
+<main>
+    <form action="feedback.php" method="POST">
+
+        <h2>⭐ Feedback Form</h2>
+
+        <label>Give Your Rating</label>
+
+        <select name="rating" required>
+            <option value="">Select Rating</option>
+            <option value="5">5 - Excellent</option>
+            <option value="4">4 - Very Good</option>
+            <option value="3">3 - Good</option>
+            <option value="2">2 - Average</option>
+            <option value="1">1 - Poor</option>
+        </select>
+
+        <textarea name="comments"
+                  placeholder="Write Your Feedback"
+                  required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+
+        <p style="text-align:center;">
+            <a href="user_dashboard.php">Back to Dashboard</a>
+        </p>
+
+    </form>
+</main>
+
+</body>
+</html>

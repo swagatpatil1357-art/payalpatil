@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♻ Smart Waste Management</h1>
+    <p>Admin Control Panel</p>
+</header>
+
+<main>
+    <form action="admin_login.php" method="POST">
+
+    <h2>🔐 Admin Login</h2>
+
+    <input type="text"
+           name="username"
+           placeholder="Enter Admin Username"
+           required>
+
+    <input type="password"
+           name="password"
+           placeholder="Enter Admin Password"
+           required>
+
+    <button type="submit">Admin Login</button>
+
+    <p style="text-align:center; margin-top:20px;">
+        <a href="index.php">← Back to Home</a>
+    </p>
+
+</form>

@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f2;
+    color: #263b2d;
+}
+
+header {
+    background: #167d45;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #105b32;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a8f0b9;
+}
+
+main {
+    text-align: center;
+    padding: 70px 15px;
+}
+
+main h2 {
+    color: #167d45;
+    margin-bottom: 20px;
+}
+
+main p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.start-btn {
+    display: inline-block;
+    background: #167d45;
+    color: white;
+    padding: 14px 28px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section {
+    text-align: center;
+    padding: 45px 15px;
+    margin: 15px;
+    background: white;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #167d45;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #105b32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+/* ATTRACTIVE REGISTRATION PAGE */
+
+body:has(form) {
+    background: linear-gradient(135deg, #064e3b, #0f766e, #34d399);
+    min-height: 100vh;
+}
+
+/* Registration Main */
+body:has(form) main {
+    padding: 45px 15px;
+}
+
+/* Form Card */
+body:has(form) form {
+    background: rgba(255, 255, 255, 0.97);
+    max-width: 480px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 22px;
+    border: none;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Form Heading */
+body:has(form) form h2 {
+    color: #047857;
+    font-size: 28px;
+    margin-bottom: 28px;
+}
+
+/* Input Design */
+body:has(form) form input,
+body:has(form) form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 2px solid #d1fae5;
+    border-radius: 12px;
+    background: #f0fdf4;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+body:has(form) form input:focus,
+body:has(form) form textarea:focus {
+    border-color: #059669;
+    background: white;
+    outline: none;
+    box-shadow: 0 0 10px rgba(5, 150, 105, 0.2);
+}
+
+/* Register Button */
+body:has(form) form button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #047857, #10b981);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body:has(form) form button:hover {
+    background: linear-gradient(135deg, #065f46, #047857);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(4, 120, 87, 0.3);
+}

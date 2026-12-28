@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Complaints Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♻ Smart Waste Management</h1>
+    <p>Submit Your Complaint</p>
+</header>
+
+<main>
+    <form action="complaints.php" method="POST">
+
+        <h2>📢 Complaint Form</h2>
+
+        <input type="text"
+               name="subject"
+               placeholder="Enter Complaint Subject"
+               required>
+
+        <textarea name="description"
+                  placeholder="Describe Your Complaint"
+                  required></textarea>
+
+        <button type="submit">Submit Complaint</button>
+
+        <p style="text-align:center;">
+            <a href="user_dashboard.php">Back to Dashboard</a>
+        </p>
+
+    </form>
+</main>
+
+</body>
+</html>
